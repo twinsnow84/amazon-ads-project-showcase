@@ -10,7 +10,15 @@ To do this, I built an automated weekly reporting tool. It pulls the account's S
 
 The seller runs over 100 Sponsored Products campaigns. Amazon's console shows the numbers but not the story: which campaigns suddenly started spending more, which keywords cost money without selling anything, and how performance is changing week to week, especially heading into the holiday season. Pulling and comparing this by hand every week was slow and easy to get wrong.
 
-## What it does
+
+## Results
+
+- The client used the report to **cut bids on two high-spend keywords** and to **shut down an underperforming campaign**.
+- The color-coded comparison tables were very useful for reviewing ad costs each week.
+- The weekly charts show trends and anomalies that should be dealt with.
+- Features like the NEW badges and day-of-week-aligned charts were added directly from client feedback.
+
+## What the Weekly Report does
 
 1. **Pulls the data automatically.** Requests the search-term report from the Amazon Ads Reporting API (v3), waits for Amazon to generate it, and downloads it.
 2. **Builds up history.** Each pull is merged into a SQLite database that I can query with SQL. The report always covers a rolling 90-day window, even though each API pull is short.
@@ -43,13 +51,6 @@ Weeks start on the report's first day, and partial weeks are labeled so a short 
 ![CTR, CVR and ACOS by week](images/chart-ctr-cvr-acos.png)
 
 The full report also includes daily cost-per-click vs. revenue-per-click, a breakdown by product color and set, and a separate list of keywords duplicated across campaigns.
-
-## Results
-
-- The client used the report to **cut bids on two high-spend keywords** and to **shut down an underperforming campaign**.
-- The color-coded comparison tables were very useful for reviewing ad costs each week.
-- The weekly charts show trends and anomalies that should be dealt with.
-- Features like the NEW badges and day-of-week-aligned charts were added directly from client feedback.
 
 ## How I built it
 
