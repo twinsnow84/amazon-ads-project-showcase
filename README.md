@@ -6,6 +6,16 @@ To do this, I built an automated weekly reporting tool. It pulls the account's S
 
 > **The code for this project is private** because it was built for a client. This repo describes the project and shows sample output. All images use **anonymized sample data**: campaign, keyword and product names are made up, and the numbers are scaled and randomized.
 
+## Project size
+
+| | Files | Lines of code |
+|---|---|---|
+| Python files | 15 | 1,765 |
+| Jupyter notebooks | 8 | 943 |
+| **Total** | **23** | **2,708** |
+
+Lines of code count non-blank lines, including comments. For notebooks, only code cells are counted. The largest file is the weekly report script, at about 970 lines.
+
 ## The problem
 
 The seller runs over 100 Sponsored Products campaigns. Amazon's console shows the numbers but not the story: which campaigns suddenly started spending more, which keywords cost money without selling anything, and how performance is changing week to week, especially heading into the holiday season. Pulling and comparing this by hand every week was slow and easy to get wrong.
